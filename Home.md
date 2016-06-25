@@ -6,6 +6,7 @@
 * プログラムの実行に必要なファイル
 MainScript.ps1です。
 https://github.com/morokoshi/Bing-Homepage-Gallery-Downloader/blob/master/Bing%20Homepage%20Gallery%20Downloader/MainScript.ps1
+"RAW"ボタンを右クリックしてから"対象をファイルに保存"などを押して、拡張子がtxtになってしまった場合はps1に変更してからダウンロードしてください。
 
 * PowerShell実行ポリシーについて
 Set-ExecutionPolicy RemoteSigned に変更をしてください。
