@@ -1,0 +1,16 @@
+* 使い方
+1. MainScript.ps1 をPowerShellで実行します。
+2. 保存先を訪ねられますので、新しいフォルダーを作成して待ちます。
+![image](https://cloud.githubusercontent.com/assets/760251/16358244/f5729154-3b48-11e6-841b-4303448d2432.png)
+
+* プログラムの実行に必要なファイル
+MainScript.ps1です。
+https://github.com/morokoshi/Bing-Homepage-Gallery-Downloader/blob/master/Bing%20Homepage%20Gallery%20Downloader/MainScript.ps1
+
+* PowerShell実行ポリシーについて
+Set-ExecutionPolicy RemoteSigned に変更をしてください。
+https://technet.microsoft.com/ja-jp/library/ee176961.aspx
+そうすると、ps1ファイルを右クリックで"PowerShellで実行"が選択できるようになります。
+
+* セキュリティの理由などから実行できない場合
+PowerShellに貼りつけてから実行できます。
