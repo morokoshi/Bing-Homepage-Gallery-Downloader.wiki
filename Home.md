@@ -15,3 +15,4 @@ https://technet.microsoft.com/ja-jp/library/ee176961.aspx
 
 ## セキュリティの理由などから実行できない場合
 PowerShellに貼りつけてから実行できます。
+![image](https://cloud.githubusercontent.com/assets/760251/16358344/6fa084ac-3b4b-11e6-9091-a6fa11725058.png)
